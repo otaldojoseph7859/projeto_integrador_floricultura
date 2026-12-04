@@ -1,0 +1,196 @@
+/* APRESENTAÇÃO */
+.apresentacao {
+   width: 55%;
+   min-height: 280px;
+   margin: 55px auto 65px;
+   background-color: #f5ad60;
+   display: flex;
+   align-items: center;
+   padding: 15px;
+   gap: 0;
+}
+
+.logo-apresentacao {
+   width: 30%;
+   height: 380px;
+   background-color: #f7f5ed;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-shrink: 0;
+}
+
+.logo-apresentacao img {
+   width: 95%;
+   height: 280px;
+   object-fit: contain;
+}
+
+.texto-apresentacao {
+   width: 67%;
+   padding: 25px 35px;
+}
+
+.texto-apresentacao p {
+   font-size: 25px;
+   line-height: 1.5;
+   text-align: left;
+}
+
+/* PROMOÇÕES */
+.promocoes {
+   width: 88%;
+   margin: auto;
+   background-color: #a979d1;
+   border-radius: 65px;
+   padding: 20px 35px 40px;
+   position: relative;
+}
+
+.promocoes h2,
+.destaques h2 {
+   background-color: #83bd80;
+   width: 35%;
+   margin: 0 auto 25px;
+   text-align: center;
+   font-size: 32px;
+   font-weight: normal;
+   border-radius: 40px;
+   padding: 5px;
+}
+
+/* CARTÕES */
+.produtos {
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   gap: 35px;
+}
+
+.produto {
+   background-color: #f1f0e9;
+   width: 29%;
+   min-height: 345px;
+   border-radius: 55px;
+   text-align: center;
+   padding: 15px 12px;
+   position: relative;
+}
+
+/* FOTOS DAS PROMOÇÕES */
+.produto img {
+   width: 100%;
+   height: 205px;
+   object-fit: cover;
+   object-position: center;
+   border-radius: 45px;
+   display: block;
+}
+
+.produto p {
+   font-size: 16px;
+   margin-top: 10px;
+}
+
+.produto h3 {
+   font-size: 22px;
+   font-weight: normal;
+   margin-top: 8px;
+}
+
+/* DESCONTOS */
+.desconto {
+   position: absolute;
+   right: -10px;
+   top: -12px;
+   width: 62px;
+   height: 62px;
+   background-color: #ff9d00;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 23px;
+   z-index: 1;
+}
+
+/* DESTAQUES */
+.destaques {
+   width: 82%;
+   margin: 50px auto 65px;
+   background-color: #a979d1;
+   border-radius: 60px;
+   padding: 15px 35px 35px;
+   display: flex;
+   flex-direction: column;
+}
+
+.destaques h2 {
+   width: 50%;
+   margin-bottom: 20px;
+}
+
+.imagem-destaques {
+   background-color: #f3f2ed;
+   border-radius: 45px;
+   padding: 40px 25px;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+
+/* FOTOS DOS DESTAQUES */
+.img {
+   width: 29%;
+   height: 290px;
+   object-fit: cover;
+   object-position: center;
+   border-radius: 65px;
+   display: block;
+}
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+   .apresentacao {
+      width: 90%;
+      flex-direction: column;
+   }
+
+   .logo-apresentacao,
+   .texto-apresentacao {
+      width: 100%;
+   }
+
+   .logo-apresentacao img {
+      height: 220px;
+   }
+
+   .promocoes,
+   .destaques {
+      width: 90%;
+      border-radius: 35px;
+   }
+
+   .produtos {
+      flex-direction: column;
+   }
+
+   .produto {
+      width: 85%;
+   }
+
+   .imagens-destaques {
+      flex-direction: column;
+   }
+
+   .imagens-destaques img {
+      width: 85%;
+      height: 250px;
+   }
+
+   .promocoes h2,
+   .destaques h2 {
+      width: 75%;
+   }
+}

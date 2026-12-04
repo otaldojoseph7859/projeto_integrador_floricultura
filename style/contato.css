@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+.inicio {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+}
+
+.logonome {
+    background-color: #e67ba0;
+    padding: 10px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.nome {
+    width: 400px;
+    margin-left: calc(50% - 290px);
+}
+
+.menu {
+    background-color: #d9445a;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu a {
+    color: #2d3219;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 900;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #7daa7a;
+}
+
+body {
+    background-color: #faf9f6;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 80px;
+    padding: 50px;
+}
+
+.card-horario {
+    background-color: rgba(155, 109, 186, 0.7);
+    padding: 50px;
+    border-radius: 55px;
+    width: 45%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: auto;
+}
+
+.card-endereco {
+    background-color: rgba(155, 109, 186, 0.7);
+    padding: 50px;
+    border-radius: 55px;
+    width: 25%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: auto;
+
+}
+
+.card-titulo {
+    background-color: rgba(155, 109, 186, 0.7);
+    padding: 20px;
+    border-radius: 55px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.card-lista {
+    background-color: rgba(217, 217, 217, 0.7);
+    padding: 20px;
+    border-radius: 55px;
+    text-align: left;
+    font-size: 1.5rem;
+}
+
+.card-lista ul {
+    padding: 25px;
+}
+
+.flor {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+}
+
+.rodape {
+    background-color: #7daa7a;
+    display: flex;
+    padding: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.rodape p {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.rodape .email {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.social {
+    display: flex;
+    background-color: #d9d9d9;
+    width: 20%;
+    padding: 10px;
+    border-radius: 50px;
+    flex-direction: column;
+}
+
+.social div {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.social p {
+    color: black;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.social img {
+    width: 60px;
+    height: auto;
+}

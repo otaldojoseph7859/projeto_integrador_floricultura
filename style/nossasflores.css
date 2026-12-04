@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+body {
+  background-color: #faf9f6;
+  color: #333;
+}
+/* ==================== CABEÇALHO ==================== */
+.cabecalho-topo {
+  background-color: #E67BA0; /* Rosa Floral */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+.caixa-logo {
+  background-color: #f5efe6;
+  padding: 6px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo {
+  width: 55px;
+  height: auto;
+}
+ 
+.carrinho {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #7DAA7A;
+}
+ 
+.icone-carrinho {
+  width: 70px;
+  height: auto;
+  margin-bottom: 2px;
+}
+ 
+.carrinho span {
+  font-size: 10px;
+  font-weight: bold;
+  color: #000000;
+}
+/* ==================== MENU ==================== */
+.menu {
+  background-color: #D9445A; /* Vermelho Rosado */
+  padding: 10px 0;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+/* Textos dos links do menu alterados para preto */
+.menu a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.menu a:hover,
+.menu a.ativo {
+  color: #7daa7a;
+}
+/* ==================== CONTEÚDO E SEÇÕES ==================== */
+.conteudo-principal {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+.secao {
+  background-color: #986DBA; /* Roxo Lavanda */
+  border-radius: 35px;
+  padding: 30px 40px 40px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.titulo-secao {
+  background-color: #7DAA7A; /* Verde Folha */
+  width: fit-content;
+  min-width: 260px;
+  margin: 0 auto 30px;
+  padding: 8px 35px;
+  border-radius: 50px;
+  text-align: center;
+}
+ 
+.titulo-secao h2 {
+  font-size: 26px;
+  font-weight: normal;
+  color: #000000;
+}
+ 
+.grade {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.cartao {
+  background-color: #f5efe6;
+  border-radius: 35px;
+  padding: 20px;
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+.cartao-imagem {
+  width: 180px;
+  height: 180px;
+  border-radius: 25px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  background-color: #fff;
+}
+.cartao-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cartao h3 {
+  font-size: 15px;
+  font-weight: normal;
+  color: #000000;
+  margin-bottom: 6px;
+}
+.preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 15px;
+}
+.botao {
+  background-color: #F2B33D;
+  color: #ffffff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+.botao:hover {
+  background-color: #d99f30;
+  transform: scale(1.03);
+}
+/* ==================== AVISO E RODAPÉ ==================== */
+.aviso {
+  background-color: #7DAA7A;
+  color: #000000; /* Texto do aviso informativo em preto */
+  text-align: center;
+  padding: 12px 20px;
+  margin-top: 35px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.barra-rodape {
+  background-color: #E67BA0;
+  height: 30px;
+  width: 100%;
+  margin-top: 20px;
+}
+/* ==================== RESPONSIVIDADE ==================== */
+@media (max-width: 768px) {
+  .cabecalho-topo {
+     flex-direction: column;
+     gap: 15px;
+     text-align: center;
+  }
+  .menu ul {
+     flex-wrap: wrap;
+     gap: 15px;
+  }
+  .grade {
+     flex-direction: column;
+     align-items: center;
+  }
+  .cartao {
+     width: 100%;
+     max-width: 320px;
+  }
+}
+ 
+ 
